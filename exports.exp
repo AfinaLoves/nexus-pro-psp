@@ -1,0 +1,28 @@
+# Define the exports for Project Nexus PRX
+PSP_BEGIN_EXPORTS
+
+# Mandatory kernel module exports
+PSP_EXPORT_START(syslib, 0, 0x8000)
+PSP_EXPORT_FUNC_HASH(module_start)
+PSP_EXPORT_VAR_HASH(module_info)
+PSP_EXPORT_FUNC_HASH(module_stop)
+PSP_EXPORT_FUNC_HASH(module_reboot_before)
+PSP_EXPORT_END
+
+# Kernel clients only. The ABI has direct pointers and kernel callbacks.
+PSP_EXPORT_START(NexusBridge, 0, 0x0001)
+PSP_EXPORT_FUNC(nexus_ext_register_render)
+PSP_EXPORT_FUNC(nexus_ext_toast)
+PSP_EXPORT_FUNC(nexus_ext_is_vsh)
+PSP_EXPORT_FUNC(nexus_ext_get_abi_version)
+PSP_EXPORT_FUNC(nexus_ext_get_hw_info)
+PSP_EXPORT_FUNC(nexus_ext_register_panel)
+PSP_EXPORT_END
+
+PSP_EXPORT_START(NexusRuntime, 0, 0x0001)
+PSP_EXPORT_FUNC(nexus_ext_get_services)
+PSP_EXPORT_FUNC(nexus_ext_get_services_v2)
+PSP_EXPORT_FUNC(nexus_ext_register_bgm_drawer)
+PSP_EXPORT_END
+
+PSP_END_EXPORTS

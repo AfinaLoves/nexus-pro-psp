@@ -1,0 +1,25 @@
+# Build outputs
+*.o
+*.d
+*.su
+*.elf
+*.prx
+*.map
+*.exe
+*.zip
+subplugins/*/exports.c
+tests/build/
+
+# Local workspace / lab artifacts
+night_engineer/
+notes/
+release/
+01_PRIORITY_MASTER_PLAN.md
+graph.json
+run_showcase.bat
+tools/*.png
+tools/*.ppm
+tools/cheat.db
+tools/render_preview
+tools/lab_verify/
+tools/ppsspp_showcase/

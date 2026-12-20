@@ -3,6 +3,17 @@
 > **Официальный трейлер (1080p60, реальная PSP):** https://youtu.be/b0hDoyht7Og  
 > **Скачать (установка в 1 клик):** [GitHub Releases](https://github.com/AfinaLoves/nexus-pro-psp/releases)
 
+## Какую версию скачать
+
+| Твоя PSP или установленная версия | Скачать |
+| --- | --- |
+| PSP-3000 **04g** | [RC2a Universal · полная сборка](https://github.com/AfinaLoves/nexus-pro-psp/releases/download/v4.0.1-rc2a/NexusPro_v4.0.1_RC2a_Universal.zip) · автоматический запуск Game Check |
+| PSP-3000 **09g** | [RC2a Universal · полная сборка](https://github.com/AfinaLoves/nexus-pro-psp/releases/download/v4.0.1-rc2a/NexusPro_v4.0.1_RC2a_Universal.zip) · прежний алгоритм калибровки |
+| Другие ревизии или ревизия неизвестна | [Основной релиз v4.0](https://github.com/AfinaLoves/nexus-pro-psp/releases/tag/v4.0) · [RC1 с правками калибровки и ARK-5](https://github.com/AfinaLoves/nexus-pro-psp/releases/tag/v4.0.1-rc1) |
+| Уже стоит 04g Game Check 1 или Universal RC2 | [Обновить только ядро до RC2a](https://github.com/AfinaLoves/nexus-pro-psp/releases/download/v4.0.1-rc2a/NexusPro_v4.0.1_RC2a_Universal_CoreOnly.zip) |
+
+**[RC2a — предварительная версия](https://github.com/AfinaLoves/nexus-pro-psp/releases/tag/v4.0.1-rc2a).** Для 04g и 09g нужен один архив. NexusCalV2 определит плату автоматически. По одной надписи PSP-3000 ревизию определить нельзя. Перед установкой сохрани копию файлов и прочитай README_INSTALL.txt. При разгоне возможны зависания и перезагрузки.
+
 ## Архитектура: ядро и выгружаемые подплагины
 
 `nexus_core.prx` держит в памяти только критичную базу (разгон CPU/BUS и термозащита, рендер меню/HUD, яркость 11 шагов, 30-шаговая громкость с подавлением Sony OSD, FPS Unlock и менеджер модулей с `NexusBridge v2` / `NexusRuntime`).

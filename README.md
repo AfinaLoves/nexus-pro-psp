@@ -6,6 +6,17 @@
 > **Download (1-Click Plug & Play):** [GitHub Releases](https://github.com/AfinaLoves/nexus-pro-psp/releases)  
 > Russian documentation: [README_RU.md](README_RU.md)
 
+## Choose your download
+
+| Your PSP or current setup | Download |
+| --- | --- |
+| PSP-3000 **04g** | [RC2a Universal · full ZIP](https://github.com/AfinaLoves/nexus-pro-psp/releases/download/v4.0.1-rc2a/NexusPro_v4.0.1_RC2a_Universal.zip) · automatic 04g Game Check |
+| PSP-3000 **09g** | [RC2a Universal · full ZIP](https://github.com/AfinaLoves/nexus-pro-psp/releases/download/v4.0.1-rc2a/NexusPro_v4.0.1_RC2a_Universal.zip) · original calibration path |
+| Other boards or unsure which revision you have | [v4.0 main release](https://github.com/AfinaLoves/nexus-pro-psp/releases/tag/v4.0) · [RC1 calibration and ARK-5 fixes](https://github.com/AfinaLoves/nexus-pro-psp/releases/tag/v4.0.1-rc1) |
+| Already running 04g Game Check 1 or Universal RC2 | [RC2a core update only](https://github.com/AfinaLoves/nexus-pro-psp/releases/download/v4.0.1-rc2a/NexusPro_v4.0.1_RC2a_Universal_CoreOnly.zip) |
+
+**[RC2a is experimental](https://github.com/AfinaLoves/nexus-pro-psp/releases/tag/v4.0.1-rc2a).** Both revisions use the same full ZIP. NexusCalV2 detects the board. The 3000 model number alone does not identify the revision. Back up your files before installation. Read README_INSTALL.txt before calibrating. Overclocking can freeze or restart the PSP.
+
 ## Architecture: Lean Kernel + Unloadable Sub-Plugins
 
 `nexus_core.prx` keeps only essential system primitives resident in kernel RAM:
